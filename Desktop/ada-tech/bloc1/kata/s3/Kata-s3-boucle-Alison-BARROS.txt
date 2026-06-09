@@ -1,0 +1,18 @@
+Variables : note : ENTIER 
+            moyenne : REEL
+DEBUT 
+
+  moyenne <-- 0 
+
+DEBUT WHILE
+if  note != -1 do 
+   AFFICHE "Notes"
+    LIRE note //step by step 
+else note == -1 do
+ AFFICHE "Aucune note saisie"
+
+END WHILE
+moyenne <-- moyenne / note 
+ AFFICHER "la somme est", moyenne
+
+END
